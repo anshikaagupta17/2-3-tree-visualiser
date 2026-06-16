@@ -1,6 +1,6 @@
 import { useState, useCallback } from 'react';
 
-const API_BASE_URL = 'http://localhost:5000/api';
+const API_BASE_URL = 'https://two-three-tree-backend.onrender.com/api';
 
 export function useTreeAPI() {
   const [loading, setLoading] = useState(false);
