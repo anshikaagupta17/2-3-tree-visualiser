@@ -5,7 +5,11 @@ import { TwoThreeTree } from './twoThreeTree.js';
 const app = express();
 const PORT = process.env.PORT || 5000;
 
-app.use(cors());
+// ✅ Explicitly allow your Render frontend URL to talk to this backend
+app.use(cors({
+  origin: 'https://two-3-tree-visualiser.onrender.com'
+}));
+
 app.use(express.json());
 
 // In-memory 2-3 Tree instance
